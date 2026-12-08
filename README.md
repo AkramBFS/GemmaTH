@@ -4,6 +4,10 @@ GemmaTH is a browser-only study workspace built for CS and Machine Learning stud
 
 ---
 
+# Link to hosted app:
+https://bfsb.vercel.app/
+
+---
 ## 1. How to Run
 
 ```bash
